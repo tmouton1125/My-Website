@@ -8,6 +8,7 @@ box-sizing: border-box;
 .background{
     min-height: 100vh;
     position: relative;
+    padding: 20px;
 }
 
 .background::before {
