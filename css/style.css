@@ -1,0 +1,26 @@
+*{
+margin:0px;
+padding:0px;
+box-sizing: border-box;
+
+}
+
+.background{
+    min-height: 100vh;
+    position: relative;
+}
+
+.background::before {
+    pointer-events: none;
+    content:'';
+    background-image: url("/assets/queenofheaven.jpg");
+    background-repeat: repeat-y;
+    background-position: center;
+    background-size: cover;
+    top:0;
+    left:0;
+    bottom:0;
+    right:0;
+    position: absolute;
+    opacity: 0.2
+}
