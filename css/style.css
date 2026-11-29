@@ -8,7 +8,7 @@ box-sizing: border-box;
 .background{
     min-height: 100vh;
     position: relative;
-    padding: 20px;
+    padding: 15px;
 }
 
 .background::before {
@@ -24,4 +24,10 @@ box-sizing: border-box;
     right:0;
     position: absolute;
     opacity: 0.2
+}
+
+.mainimage{
+    width: 100%;
+    height: auto;
+    display: block;
 }
