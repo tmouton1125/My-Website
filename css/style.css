@@ -1,5 +1,5 @@
 *{
-margin:0px;
+margin:2px;
 padding:0px;
 box-sizing: border-box;
 
@@ -27,22 +27,4 @@ box-sizing: border-box;
     opacity: 0.2
 }
 
-.mainimage{
-    display: block;
-    max-inline-size: 100%;
-}
 
-
-.table-wrapper {
-    display: flex;
-    gap: 15px;
-    width: 98%
-}
-
-.tableleft {
-    width: 30%;
-}
-
-.tableright {
-    width: 70%;
-}
