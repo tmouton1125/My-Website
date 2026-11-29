@@ -35,7 +35,7 @@ box-sizing: border-box;
 
 .table-wrapper {
     display: flex;
-    gap: 16px;
+    gap: 15px;
     width: 100%
 }
 
@@ -45,4 +45,9 @@ box-sizing: border-box;
 
 .tableright {
     width: 60%;
+}
+
+table {
+    border-collapse: collapse;
+    table-layout: fixed;
 }
