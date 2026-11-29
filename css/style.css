@@ -18,7 +18,7 @@ box-sizing: border-box;
     background-repeat: repeat-y;
     background-position: center;
     background-size: cover;
-    display: flex;
+    display: block;
     top:0;
     left:0;
     bottom:0;
@@ -28,7 +28,6 @@ box-sizing: border-box;
 }
 
 .mainimage{
-    width: 100%;
-    height: auto;
     display: block;
+    max-inline-size: 100%;
 }
