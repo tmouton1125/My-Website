@@ -31,3 +31,18 @@ box-sizing: border-box;
     display: block;
     max-inline-size: 100%;
 }
+
+
+.table-wrapper {
+    display: flex;
+    gap: 16px;
+    width: 100%
+}
+
+.tableleft {
+    width: 40%;
+}
+
+.tableright {
+    width: 60%;
+}
