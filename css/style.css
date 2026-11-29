@@ -27,4 +27,6 @@ box-sizing: border-box;
     opacity: 0.2
 }
 
-
+.mainimage {
+    width: min-content
+}
