@@ -36,18 +36,13 @@ box-sizing: border-box;
 .table-wrapper {
     display: flex;
     gap: 15px;
-    width: 100%
+    width: 98%
 }
 
 .tableleft {
-    width: 40%;
+    width: 30%;
 }
 
 .tableright {
-    width: 60%;
-}
-
-table {
-    border-collapse: collapse;
-    table-layout: fixed;
+    width: 70%;
 }
