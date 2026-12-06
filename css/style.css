@@ -30,6 +30,7 @@ box-sizing: border-box;
 }
 
 .screen-sized-img {
-    width: 50vw;
+    width: 30vw;
+    min-width: 200px;
     height: auto;
 }
