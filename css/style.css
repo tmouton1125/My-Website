@@ -34,3 +34,7 @@ box-sizing: border-box;
     min-width: 300px;
     height: auto;
 }
+
+h3 {
+    font-weight: normal;
+}
