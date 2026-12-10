@@ -48,3 +48,7 @@ a, a:visited {
         max-width: 50%
     }
 }
+
+span {
+    color: red
+}
