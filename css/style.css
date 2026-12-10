@@ -42,3 +42,9 @@ h3, h4, h5, h6 {
 a, a:visited {
     color: blue;
 }
+
+@media screen and (min-width: 768px) {
+    .bibletable {
+        max-width: 50%
+    }
+}
